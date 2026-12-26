@@ -105,6 +105,7 @@ $collection->each(function($e){
 #### MIT License http://www.opensource.org/licenses/mit-license.html  
 
 ## Change Log ##
+* 1.0.1 - Fixed the docs examples and removed a check which was always true.
 * 1.0.0 - Raised supported PHP range to 7.1–8.5 and modernised the tooling chain (PHPStan 2.x + phpstan stubs so traits are actually analysed, PHPUnit up to 9.6, WPCS-based phpcs). Interface implementations (`ArrayAccess`, `Iterator`, `JsonSerializable`) marked with `#[\ReturnTypeWillChange]` for PHP 8.1+ without dropping PHP 7.x support. `Sequence::sum()` now filters non-numeric values to stay compatible with PHP 8.3's stricter `array_sum()`. Corrected phpdoc types on `Has_ArrayAccess::offsetSet` (nullable offset) and `Is_Iterable::key` (nullable return). **BC break:** public method parameters renamed `$function`/`$callable` → `$callback` on `apply()`, `each()`, `filter()`, `map()`, `reduce()`, `sort()`, `sorted()`, `group_by()` — positional callers unaffected, named-argument callers need to update.
 * 0.2.1 - Fix typo in docs
 * 0.2.0 - Added in option callbacks for diff and intersect, complete with helper functions for checking based on object instance or values/type. Also includes the group_by() method.

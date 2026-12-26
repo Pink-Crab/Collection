@@ -95,7 +95,7 @@ class Comparisons {
 			return -1;
 		}
 
-		if ( \is_object( $a ) && \is_object( $b ) ) {
+		if ( \is_object( $a ) ) {
 			return $a == $b ? 0 : -1; // phpcs:ignore WordPress.PHP.StrictComparisons.LooseComparison,Universal.Operators.StrictComparisons.LooseEqual
 		}
 
